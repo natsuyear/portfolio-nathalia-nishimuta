@@ -136,7 +136,7 @@ export const carrosseis = {
   },
   medlembra: {
     nome: "Mapa de interação e wireframe MedLembra",
-    imagens: criarSlides("medlembra-", 8, png, false),
+    imagens: criarSlides("medlembra-", 8, ".png", false),
     indicador: "barra",
   },
 };
