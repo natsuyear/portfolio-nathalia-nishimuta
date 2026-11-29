@@ -47,7 +47,6 @@ export const certificados = [
 // Cursos que estou fazendo agora ("quando" é opcional)
 export const formacoes = [
   { quando: "Curso 2 de 8", titulo: "Google UX Design Professional Certificate", por: "Google (Coursera)" },
-  { quando: "Cursos 2 de 4", titulo: "Especialização UI/UX Design", por: "CalArts (Coursera)" },
   { quando: "Dezembro 2026", titulo: "Recode", por: "Curso FullStack + Mentoria" },
   { quando: "2027", titulo: "FreeCodeCamp", por: "Full-Stack Developer Certification" },
 ];
