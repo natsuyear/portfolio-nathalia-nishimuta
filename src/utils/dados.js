@@ -163,7 +163,8 @@ export const linksProjetos = {
   medlembra: [
     { texto: "Ver protótipo", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/medlembra_prototipo" },
     { texto: "Abrir estudo de caso (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/estudo-de-caso-medlembra.pdf" },
-  srhub: [
+ ],
+    srhub: [
     { texto: "Ver código no GitHub", link: "https://github.com/natsuyear/sr-hub-api-recode" },
   ],
 };
