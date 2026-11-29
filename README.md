@@ -1,63 +1,58 @@
-# Portfólio Nathália Nishimuta (versão em React)
+# Portfólio Nathália Nishimuta
 
-Meu portfólio de UX/UI Design e Front-end, refeito em **React**.
-A página tem: apresentação, sobre mim, certificados, cursos em andamento, habilidades,
-projetos (com carrossel de slides e slide ampliado), fluxo do usuário e contato.
+Meu portfólio de Product Design e Front-end, feito em **React** com **Vite**.
+Mostra meu caminho da marca ao código: apresentação, sobre mim, certificados, cursos em andamento,
+habilidades, projetos (com carrossel de slides e slide ampliado), fluxo do usuário e contato.
+
+🔗 **Site:** https://natsuyear.github.io/portfolio-nathalia-nishimuta/
+
+## Projetos
+
+| Projeto | O que é |
+| --- | --- |
+| **Regina Decorações & Celevia by Regina** | Case principal: marca, UX/UI e site para um negócio de decoração de festas de Santo André |
+| **Heloísa Nail Designer** | Estudo de caso de marca, site e agendamento pelo WhatsApp para uma nail designer |
+| **CardioVita** | Meu primeiro projeto de UX (curso Google UX Design), com protótipo funcional feito com IA no Lovable |
+| **MedLembra** | App para controlar remédios (Especialização UI/UX Design CalArts): mapa de interação, wireframes e protótipo clicável |
+| **SR Hub** | Plataforma full-stack de vagas e cursos para mulheres (curso Recode), em desenvolvimento |
 
 ## Tecnologias
 
-- **React 18** carregado por CDN (unpkg), sem instalar nada
-- **Babel Standalone**: transforma o JSX em JavaScript direto no navegador
-- **CSS** puro (`style.css`)
-- **Sem build e sem npm**: é só subir os arquivos
+- **React 19**
+- **Vite** (servidor de desenvolvimento e build)
+- **CSS** puro
+- **GitHub Actions** para publicar no GitHub Pages
 
 ## Estrutura de arquivos
 
-Todos os arquivos ficam soltos na mesma pasta (sem subpastas):
-
-| Arquivo | O que faz |
+| Pasta / arquivo | O que tem |
 | --- | --- |
-| `index.html` | Carrega o CSS, o React, o Babel e os componentes |
-| `style.css` | Todos os estilos da página |
-| `dados.js` | Listas com os dados (seções, certificados, cursos, habilidades, slides, links) |
-| `App.jsx` | Componente principal: junta tudo e controla o slide ampliado (carregado por último) |
-| `Header.jsx` | Menu fixo do topo + botão de tema claro/escuro |
-| `Hero.jsx` | Apresentação com foto e botões de contato |
-| `Sobre.jsx` | Seção 01 - Sobre mim |
-| `Certificados.jsx` | Seção 02 - Certificados concluídos |
-| `Formacao.jsx` | Seção 03 - Em formação |
-| `Habilidades.jsx` | Seção 04 - Habilidades |
-| `Projetos.jsx` | Seção 05 - Projetos (os 4 cases) |
-| `Carrossel.jsx` | Carrossel de slides (setas, arrastar, teclado) |
-| `Lightbox.jsx` | Slide ampliado (contador, setas, Esc, clique fora) |
-| `Fluxo.jsx` | Seção 06 - Fluxo do usuário |
-| `Contato.jsx` | Seção 07 - Contato |
-| `Rodape.jsx` | Rodapé com links para as seções |
-| `*.jpg` / `*.png` | Imagens: foto, logos, certificados, slides e fluxo |
+| `index.html` | Página base, onde o React é montado |
+| `src/main.jsx` | Inicia o React e carrega os estilos |
+| `src/App.jsx` | Componente principal: junta todas as seções e controla o slide ampliado |
+| `src/components/` | Partes reutilizáveis: `Header`, `Hero`, `Carrossel`, `Lightbox`, `Fluxo`, `Rodape` |
+| `src/pages/` | Seções da página: `Sobre`, `Certificados`, `Formacao`, `Habilidades`, `Projetos`, `Contato` |
+| `src/utils/dados.js` | Listas com os dados (certificados, cursos, habilidades, slides, tags e links dos projetos) |
+| `src/styles/` | Estilos da página |
+| `public/` | Imagens, slides, PDFs e protótipos |
+| `vite.config.js` | Configuração do Vite (com o `base` do GitHub Pages) |
+| `.github/workflows/deploy.yml` | Publica o site automaticamente a cada atualização na `main` |
 
-Os PDFs dos estudos de caso são abertos pelo endereço completo do GitHub Pages
-(`https://natsuyear.github.io/portfolio-nathalia-nishimuta/...`), por isso não estão nesta pasta.
+Para atualizar textos, certificados ou links, quase sempre basta editar o `src/utils/dados.js`.
 
 ## Como rodar localmente
 
-O Babel busca os arquivos `.jsx` pela rede, então **abrir o `index.html` com dois cliques (file://) não funciona**.
-Use um servidor local:
+```bash
+npm install
+npm run dev
+```
 
-1. Abra a pasta no **VS Code**
-2. Instale a extensão **Live Server**
-3. Clique com o botão direito no `index.html` → **Open with Live Server**
+Depois abra o endereço que aparecer no terminal (normalmente `http://localhost:5173/portfolio-nathalia-nishimuta/`).
 
-(Outra opção: no terminal, dentro da pasta, rode `python -m http.server` e abra `http://localhost:8000`.)
+Para gerar a versão final: `npm run build` (os arquivos vão para a pasta `dist/`).
 
-## Como publicar no GitHub Pages
+## Como publicar
 
-1. Crie um repositório no GitHub (ou use um que já existe)
-2. Clique em **Add file → Upload files** e arraste **todos os arquivos** desta pasta (soltos, sem pasta)
-3. Clique em **Commit changes**
-4. Vá em **Settings → Pages**
-5. Em **Build and deployment**, escolha **Deploy from a branch**, branch **main** e pasta **/ (root)** → **Save**
-6. Depois de 1 ou 2 minutos o site aparece em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
-
-## Pendente
-
-- Foto do certificado da SAGA (2016): quando tiver a foto, salve como `cert-saga.jpg` e troque o 📷 no `Sobre.jsx`.
+O site é publicado sozinho pelo **GitHub Actions** a cada commit na branch `main`.
+Em **Settings → Pages**, a opção **Source** precisa estar em **GitHub Actions**.
+Dá para acompanhar cada publicação na aba **Actions**: verde é sucesso, vermelho é erro.
