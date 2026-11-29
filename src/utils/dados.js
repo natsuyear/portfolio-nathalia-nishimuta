@@ -1,4 +1,4 @@
-// =========================================================
+se// =========================================================
 // dados.js
 // Aqui ficam os dados do portfólio (listas).
 // Os componentes leem essas listas e usam .map() para criar o HTML.
@@ -134,8 +134,8 @@ export const carrosseis = {
     indicador: "bolinhas",
   },
   medlembra: {
-    nome: "Mapa de interação e wireframe MedLembra",
-    imagens: criarSlides("medlembra-", 8, ".png", false),
+    nome: "Estudo de caso MedLembra",
+    imagens: criarSlides("medlembra-slide-", 10, ".jpg", false),
     indicador: "barra",
   },
 };
@@ -162,8 +162,7 @@ export const linksProjetos = {
   ],
   medlembra: [
     { texto: "Ver protótipo", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/medlembra_prototipo" },
-    { texto: "Abrir mapa e wireframe (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/MedLembra_paisagem.pdf" },
-  ],
+    { texto: "Abrir estudo de caso (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/estudo-de-caso-medlembra.pdf" },
   srhub: [
     { texto: "Ver código no GitHub", link: "https://github.com/natsuyear/sr-hub-api-recode" },
   ],
