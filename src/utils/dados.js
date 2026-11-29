@@ -1,4 +1,4 @@
-se// =========================================================
+// =========================================================
 // dados.js
 // Aqui ficam os dados do portfólio (listas).
 // Os componentes leem essas listas e usam .map() para criar o HTML.
