@@ -1,6 +1,6 @@
 # Portfólio Nathália Nishimuta
 
-Meu portfólio de Product Design e Front-end, feito em **React** com **Vite**.
+Meu portfólio de AI Design e Front-end, feito em **React** com **Vite**.
 Mostra meu caminho da marca ao código: apresentação, sobre mim, certificados, cursos em andamento,
 habilidades, projetos (com carrossel de slides e slide ampliado), fluxo do usuário e contato.
 
