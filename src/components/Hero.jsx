@@ -14,8 +14,8 @@ export default function Hero() {
           <span className="x-name">Nathália <em>Nishimuta</em></span>{" "}
           <span className="x-role">— AI Design Engineer júnior</span>
         </h1>
-        <p className="x-hero__sub">Design sempre esteve na minha vida, e com a psicologia: quero criar produtos que entendem as pessoas.</p>
-        <p className="x-hero__meta">São Paulo, Brasil · 3 certificados concluídos · 3 formações em andamento · 5 projetos</p>
+          <p className="x-hero__sub">O design sempre esteve na minha vida. Com a psicologia, quero criar produtos que entendem as pessoas.</p>
+          <p className="x-hero__meta">São Paulo, Brasil · 3 certificados concluídos · 3 formações em andamento · 5 projetos</p>
         <aside className="x-next" aria-label="Próximo passo">
           <p className="x-next__head">Próximo passo</p>
           <p><strong>Vamos conversar?</strong> Estou aberta a oportunidades em vagas júnior de Design de Produto, Front-end e Ui/Ux Designer.</p>{" "}
