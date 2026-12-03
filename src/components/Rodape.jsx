@@ -7,7 +7,7 @@
 export default function Rodape() {
   return (
     <footer className="foot">
-      <p><img className="x-foot-mark" src="logo-nathalia-mark.png" alt="" width="319" height="313" />Nathália Nishimuta · AI Design Engineer · São Paulo, Brasil</p>
+      <p><img className="x-foot-mark" src="logo-nathalia-mark.png" alt="" width="319" height="313" />Nathália Nishimuta · Design Engineer · São Paulo, Brasil</p>
       <nav aria-label="Voltar às seções">
         <a href="#top">Top</a>
         {secoes.map((secao) => (
