@@ -1325,3 +1325,5 @@ body.x-lb-lock { overflow: hidden; }
 .x-lb__img.is-zoom { cursor: grab; }
 .x-lb__img.is-zoom:active { cursor: grabbing; }
 .x-lb { overflow: hidden; }
+.x-cert__soon { aspect-ratio: 1400 / 1004; display: flex; align-items: center; justify-content: center; font: 400 12px/1 var(--x-mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--x-terra); background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--x-terra) 6%, transparent) 0 10px, transparent 10px 20px), var(--x-card); border-style: dashed; }
+.x-notes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }

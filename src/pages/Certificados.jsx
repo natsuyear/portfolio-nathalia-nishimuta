@@ -10,7 +10,7 @@ export default function Certificados() {
     <section className="section" id="certificados">
       <div className="head">
         <p className="head__eyebrow x-eyebrow"><span className="x-n">02</span> — Certificados concluídos</p>
-        <h2><em>Três</em> certificados concluídos em 2026.</h2>
+        <h2><em>Quatro</em> cursos concluídos em 2026.</h2>
         <p className="head__sub x-hand-sub">Do mais recente ao mais antigo.</p>
       </div>
 
@@ -18,15 +18,19 @@ export default function Certificados() {
         {/* um cartão para cada certificado */}
         {certificados.map((cert) => (
           <li className="x-cert" key={cert.titulo}>
-            <a className="x-cert__img" href={cert.link} target="_blank" rel="noopener">
-              <img src={cert.imagem} alt={cert.alt} />
-            </a>
+            {cert.emBreve ? (
+              <div className="x-cert__img x-cert__soon">Certificado em breve</div>
+            ) : (
+              <a className="x-cert__img" href={cert.link} target="_blank" rel="noopener">
+                <img src={cert.imagem} alt={cert.alt} />
+              </a>
+            )}
             <p className="x-cert__date">{cert.data}</p>
             <h3>{cert.titulo}</h3>
             <p className="x-cert__by">{cert.por}</p>
             <div className="x-cert__foot">
               <span className="chip x-chip-done">Concluído</span>{" "}
-              <a className="link x-cert__verify" href={cert.link} target="_blank" rel="noopener">Verificar</a>
+              <a className="link x-cert__verify" href={cert.link} target="_blank" rel="noopener">{cert.emBreve ? "Ver projeto final" : "Verificar"}</a>
             </div>
           </li>
         ))}

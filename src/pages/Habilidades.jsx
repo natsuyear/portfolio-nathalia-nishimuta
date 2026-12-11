@@ -23,6 +23,15 @@ function Desenho(props) {
       </svg>
     );
   }
+  if (props.tipo === "codigo") {
+    return (
+      <svg className="x-doodle x-note__doodle" viewBox="0 0 48 40" aria-hidden="true" focusable="false">
+        <path d="M16 8 L4 20 L16 32" />
+        <path d="M32 8 L44 20 L32 32" />
+        <path d="M27 4 L21 36" />
+      </svg>
+    );
+  }
   // lâmpada
   return (
     <svg className="x-doodle x-note__doodle" viewBox="0 0 40 48" aria-hidden="true" focusable="false">

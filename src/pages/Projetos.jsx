@@ -1,6 +1,6 @@
 // =========================================================
 // Projetos.jsx - seção 05 "Projetos"
-// Quatro cases: Regina Decorações & Celevia, Heloísa Nail Designer, CardioVita e SR Hub
+// Cinco cases: S R Hub, Regina Decorações & Celevia, Heloísa Nail Designer, CardioVita e MedLembra
 // Os slides, tags e links ficam no dados.js
 // =========================================================
 import React from "react";
@@ -39,6 +39,30 @@ export default function Projetos(props) {
         <p className="head__eyebrow x-eyebrow"><span className="x-n">05</span> — Projetos</p>
         <h2>Cinco projetos, <em>do design ao código.</em></h2>
       </div>
+
+      {/* ---------- Case 1: S R Hub (projeto final Full-Stack Recode) ---------- */}
+      <article className="x-main" aria-labelledby="case-srhub">
+        <header className="x-main__head">
+          <div>
+            <p className="x-case__label">Projeto Full-Stack · Recode · concluído em 12/2026</p>
+            <h3 id="case-srhub">S R Hub</h3>
+            <p className="x-main__sub">Vagas remotas e cursos no seu ritmo, para quem cuida de crianças.</p>
+          </div>
+          <div className="x-main__intro prose">
+            <p>Projeto final do curso Full-Stack da Recode, desenvolvido por mim com o auxílio do Hark. É uma plataforma para mães, pais e responsáveis encontrarem vagas remotas e flexíveis e cursos no próprio ritmo. O nome vem das minhas filhas, Safira e Ruby.</p>
+            <p>Fiz as três camadas: banco MySQL com 4 tabelas ligadas por chave estrangeira, API REST em Java Spring Boot com 4 CRUDs (vagas, cursos, usuárias e candidaturas) testados no Postman, e front-end em React que consome a API pelo Axios, com telas para candidata, empresa e admin.</p>
+          </div>
+          <p className="x-main__sub"><strong>Como usei IA:</strong> usei o Hark para tirar dúvidas, revisar meu código e entender cada parte da API antes de subir para o GitHub.</p>
+          <Tags lista={tagsProjetos.srhub} />
+        </header>
+        <div className="x-part">
+          <div className="x-part__head">
+            <div></div>
+            <Botoes lista={linksProjetos.srhub} />
+          </div>
+          <Carrossel dados={carrosseis.srhub} abrirLightbox={props.abrirLightbox} />
+        </div>
+      </article>
 
       {/* ---------- Case 1: Regina Decorações & Celevia by Regina ---------- */}
       <article className="x-main" aria-labelledby="case-regina">
@@ -150,28 +174,6 @@ export default function Projetos(props) {
         </div>
       </article>
 
-      {/* ---------- Case 4: SR Hub (sem carrossel, só o link do código) ---------- */}
-      <article className="x-main" aria-labelledby="case-srhub">
-        <header className="x-main__head">
-          <div>
-            <p className="x-case__label">Projeto Full-Stack · Recode · em desenvolvimento</p>
-            <h3 id="case-srhub">SR Hub</h3>
-            <p className="x-main__sub">Vagas e cursos para mulheres, num só lugar.</p>
-          </div>
-          <div className="x-main__intro prose">
-            <p>Plataforma full-stack desenvolvida por mim com o auxílio do Hark no curso da Recode. Empresas parceiras publicam vagas direto no SR Hub, com curadoria antes de ir ao ar, e as usuárias encontram vagas e cursos e se candidatam pela própria plataforma.</p>
-            <p>O back-end já está pronto: uma API REST em Java com quatro recursos (usuárias, vagas, cursos e candidaturas), cada um com cadastro, consulta, edição e exclusão, e banco de dados SQL. Agora estou construindo o front-end em React a partir dos meus protótipos.</p>
-          </div>
-          <p className="x-main__sub"><strong>Como usei IA:</strong> usei o Hark para tirar dúvidas, revisar meu código e entender cada parte da API antes de subir para o GitHub.</p>
-          <Tags lista={tagsProjetos.srhub} />
-        </header>
-        <div className="x-part">
-          <div className="x-part__head">
-            <div></div>
-            <Botoes lista={linksProjetos.srhub} />
-          </div>
-        </div>
-      </article>
     </section>
   );
 }

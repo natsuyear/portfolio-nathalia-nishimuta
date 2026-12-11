@@ -20,7 +20,7 @@ export default function Sobre(props) {
 
       <div className="x-about">
         <div className="prose">
-          <p>Estudei Psicologia na Uninove (não concluído) e hoje estou em transição de carreira para Design Engineer, unindo design de produto e front-end.</p>
+          <p>Estudei Psicologia na Uninove (não concluído) e hoje estou em transição de carreira para Design Engineer, unindo design de produto e desenvolvimento full-stack, que concluí na Recode em dezembro de 2026.</p>
           <p>Quero unir tecnologia, psicologia e arte para criar produtos que entendem as pessoas. Sou mãe de duas meninas e estudo com rotina e disciplina.</p>
           <p>Comecei no design há muitos anos, dentro da Regina Decorações, o negócio de festas da minha mãe. Hoje levo essa marca do papel ao código.</p>
         </div>
