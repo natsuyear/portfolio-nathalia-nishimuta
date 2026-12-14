@@ -14,7 +14,7 @@ export default function Hero() {
           <span className="x-name">Nathália <em>Nishimuta</em></span>{" "}
           <span className="x-role">— Design Engineer e Full-Stack júnior</span>
         </h1>
-          <p className="x-hero__sub">O design sempre esteve na minha vida. Com a psicologia, quero criar produtos que entendem as pessoas.</p>
+          <p className="x-hero__sub">Crio interfaces no Figma e levo elas até o código, do front ao back-end.</p>
           <p className="x-hero__meta">São Paulo, Brasil · Full-Stack pela Recode · 4 cursos concluídos · 2 formações em andamento · 5 projetos</p>
         <aside className="x-next" aria-label="Próximo passo">
           <p className="x-next__head">Próximo passo</p>
