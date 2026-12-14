@@ -67,7 +67,7 @@ export const habilidades = [
     itens: [
       { nome: "Pesquisa com usuários" },
       { nome: "Persona (experiência do usuário)" },
-      { nome: "Empatia e comportamento humano", obs: "(base em Psicologia)" },
+      { nome: "Empatia e comportamento humano" },
       { nome: "Design cognitivo" },
       { nome: "Design inclusivo e acessível" },
       { nome: "Design thinking" },
