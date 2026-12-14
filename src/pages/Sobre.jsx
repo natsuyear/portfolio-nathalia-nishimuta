@@ -15,19 +15,18 @@ export default function Sobre(props) {
     <section className="section" id="sobre">
       <div className="head">
         <p className="head__eyebrow x-eyebrow"><span className="x-n">01</span> — Sobre mim</p>
-        <h2>Tecnologia, psicologia e arte, <em>juntas.</em></h2>
+        <h2>Design e código, <em>juntos.</em></h2>
       </div>
 
       <div className="x-about">
         <div className="prose">
-          <p>Estudei Psicologia na Uninove (não concluído) e hoje estou em transição de carreira para Design Engineer, unindo design de produto e desenvolvimento full-stack, que concluí na Recode em dezembro de 2026.</p>
-          <p>Quero unir tecnologia, psicologia e arte para criar produtos que entendem as pessoas. Sou mãe de duas meninas e estudo com rotina e disciplina.</p>
-          <p>Comecei no design há muitos anos, dentro da Regina Decorações, o negócio de festas da minha mãe. Hoje levo essa marca do papel ao código.</p>
+          <p>Hoje estou em transição de carreira para Design Engineer, unindo design de produto e desenvolvimento full-stack, que concluí na Recode em dezembro de 2026.</p>
+           <p>Quero criar produtos que entendem as pessoas. Sou mãe de duas meninas e estudo com rotina e disciplina.</p>
         </div>
         {/* bilhete na margem */}
         <aside className="x-margin" aria-label="Nota na margem">
           <p className="x-margin__label" aria-hidden="true">Nota</p>
-          <p className="x-margin__note">psicologia + arte + tecnologia ✏️</p>
+          <p className="x-margin__note">design + arte + código ✏️</p>
           <img className="x-margin__brain" src="logo-nathalia-mark.png" alt="" width="319" height="313" />
         </aside>
       </div>
@@ -48,7 +47,7 @@ export default function Sobre(props) {
           <figcaption>certificado SAGA · curso Start · 248h · toque para ampliar</figcaption>
         </figure>
       </div>
-      <p className="fineprint">Moro em São Paulo, Brasil.</p>
+      <p className="fineprint">Moro em São Paulo, Brasil. Cursei um ano de Psicologia na Uninove.</p>
     </section>
   );
 }
